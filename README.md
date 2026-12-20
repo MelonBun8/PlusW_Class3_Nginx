@@ -29,4 +29,11 @@ I tried basic commands:
    20  ls /var/www/html
 
 Asked PlusW Claude to create the relevant files and placed them in relevant folders on my local machine's git repo folder.
-(added responsiveness, dark mode, self-populated info, etc.)
+(added responsiveness, dark mode, self-populated info, etc.
+other  requirements like custom font, all required sections, responsive, toggle-able dark mode button, etc.) also added
+
+I then used SCP to one-time copy my entire website folder to my EC2 instance / VM.
+scp -i PlusW_Class_3And4_Key.pem -r PlusW_Class3_Nginx/ ubuntu@98.84.181.66:/home/ubuntu
+
+Then when I run ls or ls ~ I get the folder PlusW_.... in the right place!
+
