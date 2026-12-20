@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saad Arfan — Portfolio</title>
+
+  <!-- Google Fonts: Baloo 2 for bubbly display headings, Nunito Sans for easy-to-read body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!-- data-theme gets set to "light" or "dark" by script.js before paint, based on
+     the saved choice in localStorage (or the system preference on first visit). -->
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <!-- Frosted-glass pill navbar that sits fixed at the top. The hamburger button only -->
+  <!-- shows on small screens; script.js toggles the .open class on #navLinks. -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#home" class="navbar__brand">
+        <span class="navbar__droplet" aria-hidden="true"></span>
+        <span class="navbar__brand-text">Saad Arfan</span>
+      </a>
+
+      <nav>
+        <ul class="navbar__links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <!-- Dark mode toggle: shows a moon in light mode (click to go dark) and a sun in -->
+        <!-- dark mode (click to go light). Which icon is visible is controlled in CSS -->
+        <!-- using the data-theme attribute on <html>, so no JS is needed just to swap icons. -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M12 2.5v2.5M12 19v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2.5 12H5M19 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <!-- Floating blob shapes are purely decorative background flourishes -->
+      <div class="hero__blob hero__blob--one" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--two" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--three" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow">AI Engineer — Computer Vision &amp; RAG Systems</p>
+        <h1 class="hero__title">I build AI and DevOps<br>solutions for enterprises.</h1>
+        <p class="hero__subtitle">
+          Hi, I'm Saad — I design and ship computer vision pipelines and
+          retrieval-augmented generation systems, from model training to
+          production backends.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">See my work</a>
+          <a href="#contact" class="btn btn--ghost">Say hello</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="about__art" aria-hidden="true">
+        <div class="about__blob"></div>
+        <div class="about__droplet about__droplet--a"></div>
+        <div class="about__droplet about__droplet--b"></div>
+      </div>
+
+      <div class="about__text">
+        <h2 class="section-heading">About me</h2>
+        <p>
+          I'm a Junior AI Engineer at OctDaily, where I build computer vision
+          pipelines (segmentation with Detectron2 and YOLO) and enterprise
+          RAG systems for natural-language database querying. I'm also
+          finishing my BSc in Computer Science at FAST-NUCES, Karachi.
+        </p>
+        <p>
+          I care about solutions that are accurate, fast, and easy to use —
+          and about writing code other people (and future me) can actually
+          follow.
+        </p>
+
+        <ul class="about__skills">
+          <li>Python &amp; PyTorch</li>
+          <li>Computer Vision</li>
+          <li>LangChain / LangGraph</li>
+          <li>FastAPI</li>
+          <li>Docker</li>
+          <li>React</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects" id="projects">
+      <h2 class="section-heading section-heading--center">Projects</h2>
+      <p class="section-subheading">A few things I've built recently.</p>
+
+      <div class="projects__grid">
+
+        <article class="card">
+          <div class="card__thumb card__thumb--one" aria-hidden="true"></div>
+          <h3 class="card__title">Enterprise NL-to-SQL RAG</h3>
+          <p class="card__text">
+            A plug-and-play natural-language-to-SQL retrieval system using
+            Weaviate, BGE-M3 embeddings and LangGraph, with dynamic schema
+            discovery for multi-database querying. Built at OctDaily.
+          </p>
+          <a href="#" class="card__link">View project →</a>
+        </article>
+
+        <article class="card">
+          <div class="card__thumb card__thumb--two" aria-hidden="true"></div>
+          <h3 class="card__title">CV Segmentation Pipeline</h3>
+          <p class="card__text">
+            Computer vision pipelines for semantic and instance segmentation,
+            moving from unsupervised clustering to fine-tuned Detectron2 and
+            YOLO models. Built at OctDaily.
+          </p>
+          <a href="#" class="card__link">View project →</a>
+        </article>
+
+        <article class="card">
+          <div class="card__thumb card__thumb--three" aria-hidden="true"></div>
+          <h3 class="card__title">RAG Chatbot Migration</h3>
+          <p class="card__text">
+            Migrated a client chatbot from Dialogflow to a custom RAG
+            pipeline with LangChain and Streamlit, cutting hallucinations
+            versus the old intent-based system. Built at ePlanet Global.
+          </p>
+          <a href="#" class="card__link">View project →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__card">
+        <h2 class="section-heading">Get in touch</h2>
+        <p class="section-subheading">
+          Have a project in mind, or just want to say hi? Drop me a line below,
+          or reach me directly at
+          <a href="mailto:saad8arfan8@gmail.com">saad8arfan8@gmail.com</a>.
+        </p>
+
+        <!-- Handled entirely in script.js — no backend yet, so it just shows a friendly message. -->
+        <form id="contactForm" class="contact__form" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me a bit about your project..." required></textarea>
+
+          <button type="submit" class="btn btn--primary btn--full">Send message</button>
+
+          <p class="contact__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      &copy; <span id="year"></span> Saad Arfan ·
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="#" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
